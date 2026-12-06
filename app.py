@@ -286,9 +286,12 @@ with t4:
       m3.metric("Retorno Fixo", f"R$ {tg:,.2f}".replace(".", ","))
       for i, tag, ac in out:
         st.write(f"**Jogo {i:02d}:** {tag}")
+        
     except Exception:
+      st.error("Erro")
+        
 
 
 
 
-    st.error("Erro")
+    
